@@ -52,3 +52,34 @@ function Header() {
     </header>
   );
 }
+function Footer() {
+  return (
+    <footer className="footer" id="about">
+      <div className="container footer-content">
+        <div>
+          <Link to="/" className="logo footer-logo">
+            WEB<span>WORK</span>
+          </Link>
+          <p>Знаходьте перевірених майстрів для будь-яких завдань.</p>
+        </div>
+
+        <div>
+          <h3>Навігація</h3>
+          <Link to="/">Головна</Link>
+          <Link to="/catalog">Каталог майстрів</Link>
+          <Link to="/login">Вхід</Link>
+        </div>
+
+        <div>
+          <h3>Контакти</h3>
+          <p>Україна, Житомир</p>
+          <p>webwork@example.com</p>
+        </div>
+      </div>
+
+      <div className="copyright">
+        © 2026 WEB WORK. Усі права захищені.
+      </div>
+    </footer>
+  );
+}
