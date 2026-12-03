@@ -83,3 +83,41 @@ function Footer() {
     </footer>
   );
 }
+function MasterCard({ master }) {
+  return (
+    <div className="master-card">
+      <Link to={`/masters/${master.id}`}>
+        <img src={master.image} alt={master.profession} className="master-image" />
+      </Link>
+
+      <div className="master-info">
+        <div className="master-top">
+          <span className="profession">{master.profession}</span>
+          <span className="rating">
+            <Star size={15} fill="currentColor" />
+            {master.rating}
+          </span>
+        </div>
+
+        <h3>
+          <Link to={`/masters/${master.id}`}>{master.name}</Link>
+        </h3>
+
+        <p className="location">
+          <MapPin size={15} /> {master.city}
+        </p>
+
+        <p className="experience">
+          Досвід: {master.experience} років · {master.reviews} відгуків
+        </p>
+
+        <div className="card-bottom">
+          <strong>від {master.price} грн</strong>
+          <Link to={`/masters/${master.id}`} className="details-link">
+            Детальніше <ArrowRight size={16} />
+          </Link>
+        </div>
+      </div>
+    </div>
+  );
+}
